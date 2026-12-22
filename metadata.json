@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Messenger",
+  "description": "Android-style messaging app with authorization, chats, contact management, status updates, call history, starred messages, settings, notifications, and storage usage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
